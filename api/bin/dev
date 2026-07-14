@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Runs the Rails API (:3000), Solid Queue jobs, and the Vite dev server (:5173).
+exec bundle exec foreman start -f Procfile.dev "$@"

@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-abyss: #0b1220;
+  --color-hull: #131c2e;
+  --color-edge: #263251;
+  --color-paper: #e8edf7;
+  --color-fog: #8a97b0;
+  --color-dim: #5d6a85;
+  --color-up: #3ecf8e;
+  --color-down: #f2708a;
+  --color-amber: #f0b45c;
+  --color-unknown: #66738c;
+
+  --font-display: 'Bricolage Grotesque', 'IBM Plex Sans', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --animate-blink: blink 1.4s ease-in-out infinite;
+  --animate-breathe: breathe 1.8s ease-in-out infinite;
+
+  @keyframes blink {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.35;
+    }
+  }
+
+  @keyframes breathe {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 0.25;
+    }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    min-height: 100vh;
+    color: var(--color-paper);
+    font: 15px/1.5 var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(
+        1100px 480px at 50% -180px,
+        rgba(62, 207, 142, 0.06),
+        transparent 60%
+      ),
+      linear-gradient(rgba(138, 151, 176, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(138, 151, 176, 0.045) 1px, transparent 1px),
+      var(--color-abyss);
+    background-size:
+      auto,
+      32px 32px,
+      32px 32px,
+      auto;
+  }
+
+  #app {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 44px 24px 64px;
+  }
+}

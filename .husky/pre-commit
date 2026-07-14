@@ -1,0 +1,6 @@
+# Lint + format check, only when web/ files are staged.
+if git diff --cached --quiet -- web/; then
+  exit 0
+fi
+
+cd web && npm run lint && npm run format:check

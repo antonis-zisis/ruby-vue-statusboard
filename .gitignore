@@ -1,0 +1,44 @@
+node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# web/ — Vite build output
+/web/dist
+/web/dist-ssr
+*.local
+
+# api/ — Rails
+/api/.env
+/api/.env.*
+!/api/.env.example
+
+/api/log/*
+!/api/log/.keep
+/api/tmp/*
+!/api/tmp/.keep
+/api/tmp/pids/*
+!/api/tmp/pids/
+!/api/tmp/pids/.keep
+
+/api/storage/*
+!/api/storage/.keep
+
+/api/config/master.key
+
+# Editor directories and files
+**/.vscode/*
+!**/.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

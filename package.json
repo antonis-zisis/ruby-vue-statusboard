@@ -1,0 +1,17 @@
+{
+  "name": "ruby-vue-statusboard",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "author": "Antonis Zisis",
+  "description": "Tooling-only root package.json (commit linting). App code lives in api/ and web/.",
+  "scripts": {
+    "dev": "cd api && bin/dev",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "husky": "^9.1.7"
+  }
+}
